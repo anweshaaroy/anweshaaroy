@@ -20,9 +20,9 @@
 
 - 🎓 Pursuing a **Master of Technology (M.Tech) in Computer Science & Engineering** at **IIT Ropar**.
 - 🔬 Focused on **applied AI, deep learning & computer vision** - translating machine learning models and retrieval pipelines into practical tools.
-- 🧠 Working across **RAG & LLM systems**, **LoRA fine-tuning for vision language models**, and **real-time computer vision**.
-- ⚙️ Experienced in building and evaluating ML workflows with **Python, PyTorch, OpenCV**, and modern vector and API tooling.
-- 🤝 Open to **AI/ML roles, internships**, and **research collaborations**.
+- 🧠 Working across **RAG & LLM systems**, **LoRA fine-tuning for vision language models** and **real-time computer vision**.
+- ⚙️ Experienced in building and evaluating ML workflows with **Python, PyTorch, OpenCV** and modern vector and API tooling.
+- 🤝 Open to **AI/ML roles, internships** and **research collaborations**.
 
 ---
 
@@ -63,36 +63,36 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/anweshaaroy/CiteNote">CiteNote ↗</a></h3>
+<p><strong><a href="https://github.com/anweshaaroy/CiteNote">CiteNote ↗</a></strong></p>
 <p>Full-stack AI research portal built with React 19, Tailwind v4, Express 5, and MongoDB Atlas — supporting Quick & Deep modes with live web retrieval via Tavily.</p>
 <p><code>React</code> · <code>Express</code> · <code>MongoDB</code> · <code>Tavily</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/anweshaaroy/QueryLeaf">QueryLeaf ↗</a></h3>
+<p><strong><a href="https://github.com/anweshaaroy/QueryLeaf">QueryLeaf ↗</a></strong></p>
 <p>AI PDF research & study workspace using MERN, MongoDB Atlas Vector Search, and Google Gemini — featuring KaTeX math, clickable <code>[Page X]</code> citations, and a split-screen reader.</p>
 <p><code>MERN</code> · <code>Vector Search</code> · <code>Gemini</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/anweshaaroy/AgriVision-BLIP-LoRA">AgriVision-BLIP-LoRA ↗</a></h3>
+<p><strong><a href="https://github.com/anweshaaroy/AgriVision-BLIP-LoRA">AgriVision-BLIP-LoRA ↗</a></strong></p>
 <p>Parameter-efficient LoRA fine-tuning of BLIP ViT-B/16 for aerial crop-stress captioning and visual question answering on Agriculture-Vision imagery with field-grouped cross-validation.</p>
 <p><code>BLIP ViT-B/16</code> · <code>LoRA</code> · <code>Jupyter</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/anweshaaroy/resume-gap-checker">resume-gap-checker ↗</a></h3>
+<p><strong><a href="https://github.com/anweshaaroy/resume-gap-checker">resume-gap-checker ↗</a></strong></p>
 <p>AI-powered resume analyzer and ATS matcher that evaluates job description alignment, identifies missing keywords, and generates actionable bullet rewrites.</p>
 <p><code>React</code> · <code>FastAPI</code> · <code>PostgreSQL</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/anweshaaroy/gesture-control-interface">gesture-control-interface ↗</a></h3>
+<p><strong><a href="https://github.com/anweshaaroy/gesture-control-interface">gesture-control-interface ↗</a></strong></p>
 <p>Real-time, offline touchless desktop control using OpenCV and MediaPipe Hands — featuring rule-based & ML classification, One Euro smoothing, and swipe navigation.</p>
 <p><code>Python</code> · <code>OpenCV</code> · <code>MediaPipe</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/anweshaaroy/GateWay">GateWay ↗</a></h3>
+<p><strong><a href="https://github.com/anweshaaroy/GateWay">GateWay ↗</a></strong></p>
 <p>GateWay PGSL Project built with JavaScript.</p>
 <p><code>JavaScript</code></p>
 </td>
