@@ -2,11 +2,8 @@
 
 # 👋 Hi, I'm Anwesha Roy
 
----
-
 🎓 Master of Technology (CSE) @ IIT Ropar &nbsp;|&nbsp; 🤖 Applied AI & Deep Learning &nbsp;|&nbsp; 👁️ Computer Vision & RAG
 
-<br>
 
 <a href="https://www.linkedin.com/in/anwesha-roy-oishi-31548b266/"><img height="22" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 &nbsp;
