@@ -19,7 +19,7 @@
 ## 🚀 About Me
 
 - 🎓 Pursuing a **Master of Technology (M.Tech) in Computer Science & Engineering** at **IIT Ropar**.
-- 🔬 Focused on **applied AI, deep learning, and computer vision** - translating machine learning models and retrieval pipelines into practical tools.
+- 🔬 Focused on **applied AI, deep learning & computer vision** - translating machine learning models and retrieval pipelines into practical tools.
 - 🧠 Working across **RAG & LLM systems**, **LoRA fine-tuning for vision language models**, and **real-time computer vision**.
 - ⚙️ Experienced in building and evaluating ML workflows with **Python, PyTorch, OpenCV**, and modern vector and API tooling.
 - 🤝 Open to **AI/ML roles, internships**, and **research collaborations**.
